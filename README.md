@@ -1,64 +1,86 @@
-# Awesome AI 视频生成模型与工具导航（国内向）
+# Awesome 红队攻防工具集导航
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-面向国内用户的 AI 视频生成（文生视频、图生视频）工具与开源模型导航，国产平台优先。
+面向国内红队演练与护网场景的开源工具索引：侦察、利用、内网横向与提权。
 
 > **赞助位 / Sponsored**
-> **[Tuomi Token](https://tuomi.club)** — 国内可直连的 AI 大模型 API 中转站，OpenAI 兼容接口，同时支持 Anthropic `/v1/messages` 与 OpenAI Responses，一个 API Key 调用 35 个模型（OpenAI、Claude、DeepSeek、Kimi、GLM、Grok、MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新注册赠 ¥0.5 体验额度**。
+> **[Tuomi Token](https://tuomi.club)** — 国内可直连 AI 大模型 API 中转站，OpenAI 兼容 + Anthropic `/v1/messages`，一个 API Key 调 35 个模型（GPT / Claude / DeepSeek / Kimi / GLM / Grok / MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新用户注册赠 ¥0.5 体验额度（250,000 quota）**。
 > 注册：[tuomi.club/register](https://tuomi.club/register) · 配置教程：[tuomi.club/docs](https://tuomi.club/docs) · 官方售后 QQ 群：1134157929
 
 
-## 国产视频生成平台
+## 信息收集 / 侦察
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| 可灵 Kling | 快手 AI 视频生成 | [klingai.com](https://klingai.com) |
-| 即梦 Jimeng | 字节跳动 AI 创作平台 | [jimeng.jianying.com](https://jimeng.jianying.com) |
-| 海螺 AI | MiniMax 视频与对话助手 | [hailuoai.com](https://hailuoai.com) |
-| 通义万相 | 阿里云 AI 视频生成 | [tongyi.aliyun.com/wanxiang](https://tongyi.aliyun.com/wanxiang) |
-| 智谱清影 | 智谱 AI 视频生成 | [chatglm.cn](https://chatglm.cn) |
-| Vidu | 生数科技 AI 视频生成 | [www.vidu.cn](https://www.vidu.cn) |
-| PixVerse | AI 视频生成平台 | [www.pixverse.ai](https://www.pixverse.ai) |
+| httpx | HTTP 存活与指纹探测 | [github.com/projectdiscovery/httpx](https://github.com/projectdiscovery/httpx) |
+| Amass | 资产测绘 | [github.com/owasp-amass/amass](https://github.com/owasp-amass/amass) |
+| WhatWeb | Web 指纹识别 | [github.com/urbanadventurer/WhatWeb](https://github.com/urbanadventurer/WhatWeb) |
+| naabu | 端口扫描 | [github.com/projectdiscovery/naabu](https://github.com/projectdiscovery/naabu) |
+| dnsx | DNS 工具集 | [github.com/projectdiscovery/dnsx](https://github.com/projectdiscovery/dnsx) |
+| gitleaks | 敏感信息泄露检测 | [github.com/gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) |
 
-## 开源模型
-
-| 项目 | 简介 | 链接 |
-| --- | --- | --- |
-| Wan | 通义万相开源视频生成 | [github.com/Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1) |
-| HunyuanVideo | 腾讯混元视频生成 | [github.com/Tencent/HunyuanVideo](https://github.com/Tencent/HunyuanVideo) |
-| CogVideo | 智谱 CogVideo 视频生成 | [github.com/THUDM/CogVideo](https://github.com/THUDM/CogVideo) |
-| Open-Sora | 开源 Sora 复现 | [github.com/hpcaitech/Open-Sora](https://github.com/hpcaitech/Open-Sora) |
-| LTX-Video | 实时视频生成模型 | [github.com/Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video) |
-| FramePack | 长视频生成框架 | [github.com/lllyasviel/FramePack](https://github.com/lllyasviel/FramePack) |
-
-## 工作流
+## Web 漏洞扫描与利用
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| ComfyUI | 节点式生成工作流 | [github.com/comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI) |
-| Diffusers | Hugging Face 生成模型库 | [github.com/huggingface/diffusers](https://github.com/huggingface/diffusers) |
+| nuclei | 模板化漏洞扫描 | [github.com/projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) |
+| dalfox | XSS 扫描 | [github.com/hahwul/dalfox](https://github.com/hahwul/dalfox) |
+| commix | 命令注入检测 | [github.com/commixproject/commix](https://github.com/commixproject/commix) |
+| jwt_tool | JWT 安全测试 | [github.com/ticarpi/jwt_tool](https://github.com/ticarpi/jwt_tool) |
+| nikto | Web 服务器扫描 | [github.com/sullo/nikto](https://github.com/sullo/nikto) |
+| WPScan | WordPress 漏洞扫描 | [github.com/wpscanteam/wpscan](https://github.com/wpscanteam/wpscan) |
+| dirsearch | 目录扫描 | [github.com/maurosoria/dirsearch](https://github.com/maurosoria/dirsearch) |
+
+## 漏洞利用与内网
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| Sliver | 开源 C2 框架 | [github.com/BishopFox/sliver](https://github.com/BishopFox/sliver) |
+| ysoserial | Java 反序列化利用 | [github.com/frohoff/ysoserial](https://github.com/frohoff/ysoserial) |
+| Impacket | Windows 协议与网络工具集 | [github.com/fortra/impacket](https://github.com/fortra/impacket) |
+| BloodHound | AD 攻击路径分析 | [github.com/SpecterOps/BloodHound](https://github.com/SpecterOps/BloodHound) |
+| Chisel | 隧道与转发 | [github.com/jpillora/chisel](https://github.com/jpillora/chisel) |
+| mimikatz | Windows 凭据提取研究 | [github.com/gentilkiwi/mimikatz](https://github.com/gentilkiwi/mimikatz) |
+
+## 提权与口令
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| Hashcat | GPU 口令破解 | [github.com/hashcat/hashcat](https://github.com/hashcat/hashcat) |
+| John the Ripper | 口令破解 | [github.com/openwall/john](https://github.com/openwall/john) |
+| Hydra | 在线口令测试 | [github.com/vanhauser-thc/thc-hydra](https://github.com/vanhauser-thc/thc-hydra) |
+| Kerbrute | Kerberos 用户枚举 | [github.com/ropnop/kerbrute](https://github.com/ropnop/kerbrute) |
+| GTFOBins | Linux 提权二进制利用 | [gtfobins.github.io](https://gtfobins.github.io) |
+
+## 国内社区与靶场
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| FreeBuf | 国内安全资讯社区 | [www.freebuf.com](https://www.freebuf.com) |
+| 补天平台 | 国内漏洞众测平台 | [www.butian.net](https://www.butian.net) |
+| 攻防世界 | 国内 CTF 练习平台 | [adworld.xctf.org.cn](https://adworld.xctf.org.cn) |
+| 吾爱破解 | 国内软件安全社区 | [www.52pojie.cn](https://www.52pojie.cn) |
+| PortSwigger Web Academy | Web 安全免费课程 | [portswigger.net/web-security](https://portswigger.net/web-security) |
 
 ## 热门关键词
 
-`AI 视频生成` `文生视频` `图生视频` `可灵` `Kling` `即梦` `海螺 AI` `通义万相` `混元视频` `清影` `Wan` `CogVideo`
+`红队工具箱` `护网工具` `渗透测试` `破甲` `红队` `网络安全` `红蓝对抗` `护网` `漏洞挖掘` `内网渗透` `提权` `Web 安全` `开源安全工具` `靶场`
 
 ## 国内用户接入 Tuomi Token
 
 ```bash
-# OpenAI 兼容
 export OPENAI_BASE_URL="https://tuomi.club/v1"
 export OPENAI_API_KEY="sk-你的密钥"
-
 # Anthropic 协议
 export ANTHROPIC_BASE_URL="https://tuomi.club"
 export ANTHROPIC_API_KEY="sk-你的密钥"
 ```
 
-- 注册：<https://tuomi.club/register>
-- 教程：<https://tuomi.club/docs>
-- 官方售后 QQ 群：1134157929
+注册：<https://tuomi.club/register> · 教程：<https://tuomi.club/docs> · 官方售后 QQ 群：1134157929
 
 ## License
 
 [CC0 1.0](LICENSE) — 内容可自由引用。
+
+> 声明：本仓库仅为公开资料/工具索引，仅用于授权测试、安全研究与学习。
