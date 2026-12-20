@@ -77,6 +77,12 @@
 
 `红队工具箱` `护网工具` `渗透测试` `破甲` `红队` `网络安全` `红蓝对抗` `护网` `漏洞挖掘` `内网渗透` `提权` `Web 安全` `开源安全工具` `靶场`
 
+## 相关导航
+
+- [free-ai-token-guide](https://github.com/wkbnc/free-ai-token-guide) — 免费 AI Token 领取与使用指南
+- [awesome-redteam-toolkit](https://github.com/wkbnc/awesome-redteam-toolkit) — 红队攻防工具集导航
+- [个人主页](https://github.com/wkbnc) · [导航站](https://wkbnc.github.io/)
+
 ## 国内用户接入 Tuomi Token
 
 ```bash
